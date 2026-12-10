@@ -10,7 +10,7 @@
   <meta name="theme-color" content="#f7f8f1">
   <link rel="canonical" href="https://bhumika7.github.io/reading-tools-downloads/">
   <link rel="icon" href="assets/icon.png" type="image/png" sizes="128x128">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ReadEasy Toolkit">
   <meta property="og:title" content="ReadEasy Toolkit | Free Chrome Reading Extension">
@@ -27,97 +27,58 @@
 
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="brand" href="./">
+      <div class="brand">
         <img src="assets/icon.png" alt="" width="128" height="128">
         <span>ReadEasy Toolkit</span>
-      </a>
-      <nav aria-label="Main navigation">
-        <a class="nav-link" href="#install">Install guide</a>
-      </nav>
+      </div>
+      <a href="#install">Install guide</a>
     </div>
   </header>
 
   <main id="main" tabindex="-1">
     <section class="hero shell" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">A free Chrome extension</p>
-        <h1 id="hero-title">Read the web <em>your way.</em></h1>
-        <p class="intro">ReadEasy Toolkit helps readers with dyslexia or low vision adjust how websites look. Set your own text size, spacing, and contrast, or have an article read aloud.</p>
-        <div class="hero-actions">
-          <a class="download" href="https://github.com/Bhumika7/reading-tools-downloads/releases/download/v0.1.1/readeasy-toolkit-0.1.1.zip">
-            Download for Chrome
-          </a>
-          <p class="version">Version 0.1.1 · Desktop Chrome</p>
-        </div>
-      </div>
-
-      <figure class="product">
-        <div class="product-frame">
-          <img src="assets/reading-comfort.webp" width="1280" height="800" fetchpriority="high"
-            alt="The popup shows OpenDyslexic, 115 percent text size, and wider spacing next to a sample article with those settings applied.">
-        </div>
-        <figcaption>Reading comfort preset on a sample article</figcaption>
-      </figure>
+      <h1 id="hero-title">Read the web more easily</h1>
+      <p>ReadEasy Toolkit is a free Chrome extension for people with dyslexia or low vision. Adjust text size, spacing, and contrast, or listen to articles read aloud.</p>
+      <a class="download" href="https://github.com/Bhumika7/reading-tools-downloads/releases/download/v0.1.1/readeasy-toolkit-0.1.1.zip" aria-describedby="download-note">
+        Download ZIP for Chrome
+      </a>
+      <p class="download-note" id="download-note">Version 0.1.1. For desktop Chrome 123 or later. Follow the steps below to install it.</p>
     </section>
 
-    <section class="install-section" id="install" aria-labelledby="install-title">
-      <div class="shell">
-        <div class="section-heading">
-          <h2 id="install-title">Install in Chrome</h2>
-          <p>You’ll load the downloaded extension manually. You need Chrome 123 or later on a desktop computer.</p>
-        </div>
+    <section class="install shell" id="install" aria-labelledby="install-title">
+      <h2 id="install-title">Install in Chrome</h2>
+      <ol class="steps">
+        <li>
+          <h3>Unzip the download</h3>
+          <p>Extract the ZIP into a folder you can keep. Leave the folder in place after installation.</p>
+        </li>
+        <li>
+          <h3>Open Chrome’s Extensions page</h3>
+          <p>Type <code>chrome://extensions</code> in Chrome’s address bar and press Enter. Turn on <strong>Developer mode</strong>.</p>
+        </li>
+        <li>
+          <h3>Load the extension</h3>
+          <p>Click <strong>Load unpacked</strong>, then select the extracted folder that contains <code>manifest.json</code>.</p>
+        </li>
+        <li>
+          <h3>Try it on a website</h3>
+          <p>Open a web page. In Chrome’s <strong>Extensions</strong> menu, choose <strong>ReadEasy Toolkit</strong> and select <strong>Reading comfort</strong>.</p>
+        </li>
+      </ol>
 
-        <ol class="steps">
-          <li>
-            <div>
-              <h3>Download and extract</h3>
-              <p><a href="https://github.com/Bhumika7/reading-tools-downloads/releases/download/v0.1.1/readeasy-toolkit-0.1.1.zip">Download the ZIP</a> and extract it. Keep the extracted folder in a place you can find again.</p>
-            </div>
-          </li>
-          <li>
-            <div>
-              <h3>Open Extensions</h3>
-              <p>Type <code>chrome://extensions</code> into the Chrome address bar and press Enter. Turn on <strong>Developer mode</strong>.</p>
-            </div>
-          </li>
-          <li>
-            <div>
-              <h3>Load the folder</h3>
-              <p>Click <strong>Load unpacked</strong> and select the extracted folder that contains <code>manifest.json</code>. Chrome needs this folder to stay in place.</p>
-            </div>
-          </li>
-          <li>
-            <div>
-              <h3>Open ReadEasy Toolkit</h3>
-              <p>Visit a website and choose <strong>ReadEasy Toolkit</strong> from Chrome’s <strong>Extensions</strong> menu. Pin it to keep it in your toolbar.</p>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="features shell" aria-labelledby="features-title">
-      <h2 id="features-title">Make a page work for you</h2>
-      <ul class="feature-list">
-        <li>
-          <h3>Text and spacing</h3>
-          <p>Try OpenDyslexic, enlarge text up to 200%, or adjust the space between lines and letters.</p>
-        </li>
-        <li>
-          <h3>Colors and contrast</h3>
-          <p>Choose a high contrast theme or set your own colors. Save your preferences for the sites you read often.</p>
-        </li>
-        <li>
-          <h3>Reading and listening</h3>
-          <p>Follow a line with the reading ruler, open a simplified article view, or listen with an available on-device voice.</p>
-        </li>
-      </ul>
+      <details class="preview">
+        <summary>See ReadEasy Toolkit in use</summary>
+        <figure>
+          <img src="assets/reading-comfort.webp" width="1280" height="800" loading="lazy"
+            alt="ReadEasy Toolkit’s Reading comfort preset applies OpenDyslexic, larger text, and wider spacing to a sample article.">
+          <figcaption>Reading comfort preset on a sample article</figcaption>
+        </figure>
+      </details>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="shell footer-inner">
-      <p>ReadEasy Toolkit</p>
       <nav aria-label="Project information">
         <a href="https://gist.github.com/Bhumika7/67d8bce24f32097e4247a59cb875684f">Privacy policy</a>
         <a href="https://github.com/Bhumika7/reading-tools-downloads/releases">All releases</a>
