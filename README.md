@@ -2,7 +2,7 @@
 
 ReadEasy Toolkit, formerly Reading Tools, gives you control over website font, text size, spacing, and colors. It also offers a reading ruler, article view, and on-device read-aloud.
 
-[**Download ReadEasy Toolkit ZIP**](https://github.com/Bhumika7/reading-tools-downloads/releases/download/v0.1.1/readeasy-toolkit-0.1.1.zip) · [All releases](https://github.com/Bhumika7/reading-tools-downloads/releases)
+[**Visit the ReadEasy Toolkit website**](https://bhumika7.github.io/reading-tools-downloads/) · [**Download ReadEasy Toolkit ZIP**](https://github.com/Bhumika7/reading-tools-downloads/releases/download/v0.1.1/readeasy-toolkit-0.1.1.zip) · [All releases](https://github.com/Bhumika7/reading-tools-downloads/releases)
 
 ## Install in desktop Chrome
 
