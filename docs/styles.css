@@ -194,6 +194,38 @@ code {
   overflow-wrap: anywhere;
 }
 
+.extensions-address {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .4rem .65rem;
+  margin-block: .4rem;
+}
+
+.copy-address {
+  min-height: 2.75rem;
+  max-width: 100%;
+  padding: .35rem .65rem;
+  border: 1px solid var(--accent);
+  border-radius: .35rem;
+  background: var(--surface);
+  color: var(--accent);
+  font: inherit;
+  font-weight: 650;
+}
+
+.copy-address:hover {
+  text-decoration: underline;
+}
+
+.copy-status {
+  color: var(--muted);
+}
+
+.copy-status:not(:empty) {
+  margin-bottom: .4rem;
+}
+
 .preview {
   border: 1px solid var(--rule);
   border-radius: .5rem;

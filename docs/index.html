@@ -10,7 +10,8 @@
   <meta name="theme-color" content="#f7f8f1">
   <link rel="canonical" href="https://bhumika7.github.io/reading-tools-downloads/">
   <link rel="icon" href="assets/icon.png" type="image/png" sizes="128x128">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="install.js" defer></script>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ReadEasy Toolkit">
   <meta property="og:title" content="ReadEasy Toolkit | Free Chrome Reading Extension">
@@ -40,29 +41,36 @@
       <h1 id="hero-title">Read the web more easily</h1>
       <p>ReadEasy Toolkit is a free Chrome extension for people with dyslexia or low vision. Adjust text size, spacing, and contrast, or listen to articles read aloud.</p>
       <a class="download" href="https://github.com/Bhumika7/reading-tools-downloads/releases/download/v0.1.1/readeasy-toolkit-0.1.1.zip" aria-describedby="download-note">
-        Download ZIP for Chrome
+        Download ReadEasy Toolkit ZIP
       </a>
       <p class="download-note" id="download-note">Version 0.1.1. For desktop Chrome 123 or later. Follow the steps below to install it.</p>
     </section>
 
-    <section class="install shell" id="install" aria-labelledby="install-title">
+    <section class="install shell" id="install" tabindex="-1" aria-labelledby="install-title">
       <h2 id="install-title">Install in Chrome</h2>
       <ol class="steps">
         <li>
-          <h3>Unzip the download</h3>
+          <h3>Download and unzip the ZIP</h3>
+          <p><a href="https://github.com/Bhumika7/reading-tools-downloads/releases/download/v0.1.1/readeasy-toolkit-0.1.1.zip">Download ReadEasy Toolkit ZIP</a></p>
           <p>Extract the ZIP into a folder you can keep. Leave the folder in place after installation.</p>
         </li>
         <li>
           <h3>Open Chrome’s Extensions page</h3>
-          <p>Type <code>chrome://extensions</code> in Chrome’s address bar and press Enter. Turn on <strong>Developer mode</strong>.</p>
+          <p>Paste or type the address below into Chrome’s address bar, then press Enter.</p>
+          <div class="extensions-address">
+            <code id="extensions-address">chrome://extensions</code>
+            <button class="copy-address" id="copy-address" type="button" hidden>Copy Chrome extensions address</button>
+          </div>
+          <p class="copy-status" id="copy-status" role="status"></p>
+          <p>On the Extensions page, turn on <strong>Developer mode</strong>.</p>
         </li>
         <li>
           <h3>Load the extension</h3>
-          <p>Click <strong>Load unpacked</strong>, then select the extracted folder that contains <code>manifest.json</code>.</p>
+          <p>Choose <strong>Load unpacked</strong>, then select the extracted folder that contains <code>manifest.json</code>.</p>
         </li>
         <li>
           <h3>Try it on a website</h3>
-          <p>Open a web page. In Chrome’s <strong>Extensions</strong> menu, choose <strong>ReadEasy Toolkit</strong> and select <strong>Reading comfort</strong>.</p>
+          <p>Open a website, such as a news article. Select the <strong>Extensions</strong> button in Chrome’s toolbar, then choose <strong>ReadEasy Toolkit</strong> and select <strong>Reading comfort</strong>.</p>
         </li>
       </ol>
 
